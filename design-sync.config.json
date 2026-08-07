@@ -1,0 +1,8 @@
+{
+  "pkg": "rxjs-ds",
+  "globalName": "RxjsDS",
+  "shape": "package",
+  "buildCmd": "npm run build",
+  "cssEntry": "src/tokens.css",
+  "projectId": "17dd7f77-2e4c-49fb-a4aa-eb6e95617bd5"
+}
