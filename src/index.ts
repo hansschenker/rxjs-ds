@@ -39,3 +39,9 @@ export type { SpinnerProps } from './components/Spinner'
 
 export { Tabs } from './components/Tabs'
 export type { TabsProps, TabItem } from './components/Tabs'
+
+export { TraceViewer } from './components/TraceViewer'
+export type { TraceViewerProps, TraceInput } from './components/TraceViewer'
+
+export { TracePair } from './components/TracePair'
+export type { TracePairProps } from './components/TracePair'

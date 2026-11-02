@@ -2,6 +2,7 @@ import { defineConfig } from 'tsup'
 
 export default defineConfig({
   entry: ['src/index.ts'],
+  noExternal: ['rxjs-trace-viewer'],
   format: ['esm', 'cjs'],
   dts: true,
   splitting: false,
